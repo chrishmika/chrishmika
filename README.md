@@ -1,81 +1,65 @@
 <p align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="100" alt="about me gif" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:0e75b6&height=210&section=header&text=Shehan%20Chrishmika&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%20Undergraduate%20%C2%B7%20Full-Stack%20Development&descSize=17&descAlignY=56&animation=fadeIn" alt="Shehan Chrishmika" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Shehan Chrishmika</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=520&lines=Learning+full-stack+development;Computer+science+undergraduate;Ask+me+about+Java" alt="Learning full-stack development. Computer science undergraduate. Ask me about Java." />
+</p>
 
 <p align="center">
-  Passionate about full-stack development and exploring the boundless world of technology.
+  <a href="mailto:shehanchrishmika123@gmail.com"><img src="https://img.shields.io/badge/Email-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/shehan-chrishmika" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@Shortfactors" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-0e75b6?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/chrishmika_fernando/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-0e75b6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://fb.com/chrishmika" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-0e75b6?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=chrishmika&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-## About Me
+## About me
 
-- I am currently learning **full-stack development**.
-- I am a **computer science undergraduate**.
-- Ask me about **Java**.
-- Reach me at **shehanchrishmika123@gmail.com**.
+Passionate about full-stack development and exploring the boundless world of technology.
 
-<p align="center">
-  <img alt="Coding" width="520" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" />
+| | |
+|---|---|
+| **Now** | Learning full-stack development |
+| **Studying** | Computer science (undergraduate) |
+| **Ask me about** | Java |
+| **Reach me** | [shehanchrishmika123@gmail.com](mailto:shehanchrishmika123@gmail.com) |
+
+## Languages and tools
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,php,html,css" alt="Java, JavaScript, TypeScript, Python, C++, PHP, HTML, CSS" />
 </p>
 
-## GitHub Stats
+**Frameworks and databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,mongodb,mysql" alt="React, Node.js, Express.js, Tailwind CSS, Bootstrap, MongoDB, MySQL" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,linux,postman,androidstudio,figma,ps" alt="Git, Linux, Postman, Android Studio, Figma, Photoshop" />
+</p>
+
+## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chrishmika&theme=dark&show_icons=true&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chrishmika&theme=github_dark" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chrishmika&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chrishmika&theme=dark&hide_border=false" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=chrishmika&hide_border=true&background=0d1117&ring=0e75b6&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=chrishmika&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10" alt="Top languages" />
-</p>
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://www.youtube.com/@Shortfactors" target="_blank" rel="noreferrer">
-    <img src="https://github.com/user-attachments/assets/edec2607-cdd7-4641-a026-73da6f10c65a" alt="YouTube" height="64" width="64" />
-  </a>
-  <a href="https://linkedin.com/in/shehan-chrishmika" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="LinkedIn" height="50" width="50" />
-  </a>
-  <a href="https://fb.com/chrishmika" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="50" width="50" />
-  </a>
-  <a href="https://www.instagram.com/chrishmika_fernando/" target="_blank" rel="noreferrer">
-    <img src="https://www.edigitalagency.com.au/wp-content/uploads/new-Instagram-icon-png-full-colour.png" alt="Instagram" height="50" width="50" />
-  </a>
-</p>
-
-## Languages and Tools
-
-<p align="center">
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Bootstrap.svg" alt="Bootstrap" width="50" height="50" /></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg" alt="C++" width="50" height="50" /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CSS.svg" alt="CSS" width="50" height="50" /></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg" alt="Git" width="50" height="50" /></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg" alt="HTML" width="50" height="50" /></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Java-Light.svg" alt="Java" width="50" height="50" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/JavaScript.svg" alt="JavaScript" width="50" height="50" /></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MySQL-Light.svg" alt="MySQL" width="50" height="50" /></a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/Photoshop.svg" alt="Photoshop" width="50" height="50" /></a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/PHP-Light.svg" alt="PHP" width="50" height="50" /></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/Scar1109/icons/TailwindCSS-Light.svg" alt="Tailwind CSS" width="50" height="50" /></a>
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/AndroidStudio-Light.svg" alt="Android Studio" width="50" height="50" /></a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Figma-Light.svg" alt="Figma" width="50" height="50" /></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Linux-Light.svg" alt="Linux" width="50" height="50" /></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/MongoDB.svg" alt="MongoDB" width="50" height="50" /></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/NodeJS-Light.svg" alt="Node.js" width="50" height="50" /></a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Postman.svg" alt="Postman" width="50" height="50" /></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/React-Light.svg" alt="React" width="50" height="50" /></a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/ExpressJS-Light.svg" alt="Express.js" width="50" height="50" /></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="Python" width="50" height="50" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://github.com/Scar1109/skill-icons/blob/main/icons/TypeScript.svg" alt="TypeScript" width="50" height="50" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:0e75b6&height=110&section=footer" alt="" width="100%" />
 </p>
